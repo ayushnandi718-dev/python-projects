@@ -1,0 +1,14 @@
+# environments and build output
+**/.venv/
+**/__pycache__/
+**/saves/
+*.pyc
+*.pyo
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# local test output
+_tk_test.*

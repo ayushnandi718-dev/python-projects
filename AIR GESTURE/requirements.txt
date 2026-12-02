@@ -1,0 +1,10 @@
+# Pinch-to-Volume dependencies (Windows 10/11)
+# Python 3.9 - 3.12 recommended (MediaPipe has no 3.13 wheels yet).
+
+# MediaPipe >= 0.10.30 removed the legacy `mp.solutions` API that this app
+# uses, so stay on the last release that still ships it.
+mediapipe==0.10.21
+opencv-contrib-python>=4.8,<4.12
+numpy>=1.24,<2.0
+pycaw>=20240210
+comtypes>=1.2
